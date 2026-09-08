@@ -55,8 +55,8 @@ Described in the preprint: [orthoSynAssign: refine orthogroups using synteny inf
 - **Command Reference**:
   - **[orthosynassign](orthosynassign)** — Main refinement command: options, window/ratio thresholds, output format.
   - **[orthosynassign-vis](orthosynassign-vis)** — Visualization command for verifying refined orthogroups.
-- **[Pipeline Architecture & Benchmarks](Pipeline-Architecture)** — Algorithm overview, YGOB precision-recall evaluation, and
-  multithreading scalability benchmarks from the preprint.
+- **[Pipeline Architecture & Benchmarks](Pipeline-Architecture)** — Algorithm overview and multithreading scalability benchmarks
+  from the preprint.
 - **[Citation and References](Citation-and-References)** — Publication metadata and citations for underlying dependencies.
 
 [Rust]: https://rust-lang.org/

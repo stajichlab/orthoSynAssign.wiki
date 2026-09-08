@@ -4,9 +4,11 @@ orthoSynAssign can be installed via **Conda/Bioconda** (recommended), via **Pixi
 
 ## 1. Conda Installation (Recommended)
 
-The simplest way to install orthoSynAssign and its dependencies is through [Bioconda](https://anaconda.org/bioconda/orthosynassign):
+The simplest way to install orthoSynAssign and its dependencies is through [Bioconda](https://anaconda.org/bioconda/orthosynassign). Create a dedicated conda environment first, then install into it:
 
 ```sh
+conda create -n orthosynassign
+conda activate orthosynassign
 conda install bioconda::orthosynassign
 ```
 

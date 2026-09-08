@@ -16,12 +16,6 @@ At a high level, for every gene shared between two genomes in a candidate orthog
 
 ---
 
-## Evaluation on the Yeast Gene Order Browser (YGOB) Dataset
-
-orthoSynAssign was evaluated against the [Yeast Gene Order Browser (YGOB)](http://ygob.ucd.ie/) dataset, which provides a curated ground truth of syntenic ortholog relationships across yeast genomes. Compared to unrefined OrthoFinder orthogroups, orthoSynAssign's synteny-refined orthogroups substantially elevated the **Area Under the Precision-Recall Curve (AUPRC)**, demonstrating that synteny-based refinement meaningfully improves the precision of ortholog assignment without excessively sacrificing recall.
-
----
-
 ## Multithreading Scalability Benchmark
 
 To assess performance at scale, orthoSynAssign was benchmarked across **193 Eurotiomycetes genomes** (a fungal class including *Aspergillus* and related genera) while varying the thread count (`-t/--threads`):
