@@ -35,7 +35,7 @@ In the resulting figure:
 
 - Genes belonging to the observed refined orthogroup are labelled in **yellow**.
 - Genes assigned to the same orthogroup within the given window are labelled in other chromatic colors.
-- Genes with orthologs in other genomes located **outside** the given window are labelled in **gray**.
+- Genes with orthologs that are **not syntenic** within the given window are labelled in **gray**.
 
 <img src="https://raw.githubusercontent.com/stajichlab/orthoSynAssign/main/misc/SOG000023.OG0000025.svg" alt="A refined orthogroup SOG000023" width="800">
 

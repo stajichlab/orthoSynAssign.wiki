@@ -96,7 +96,7 @@ orthosynassign-vis --og_file orthogroup.tsv --sog_file Refined_SOGs.tsv --bed *.
 
 - Genes belonging to the observed refined orthogroup (SOG) are labelled in **yellow**.
 - Genes assigned to the same orthogroup within the given window are labelled in other chromatic colors.
-- Genes with orthologs in other genomes located **outside** the given window are labelled in **gray**.
+- Genes with orthologs that are **not syntenic** within the given window are labelled in **gray**.
 - Pass `-k/--keep_all_genes` to additionally display genes that were not assigned to any orthogroup.
 
 ### Single SOG Figures (default)
